@@ -113,6 +113,7 @@ Building blocks frequently used before/after OCR.
 
 - Prefer carefully licensed public datasets. **Never** publish real customer bank statements or account numbers.
 - [statement-synth](https://github.com/yuezhengb/statement-synth) - Synthetic statement PDFs when you need shareable fixtures without PII.
+- [bank-statement-conversion-benchmark](https://github.com/ycsr1349/bank-statement-conversion-benchmark) - Counted comparison of nine bank statement PDFs converted three ways (paste, generic table extraction, browser-side converter): row counts, whether the last row's balance matches the printed closing balance, and a plain note on what failed. One CSV, CC BY 4.0, synthetic and public samples only. 九份对账单三种转换方式的逐行计数对照。
 - [image-text-localization-recognition](https://github.com/whitelok/image-text-localization-recognition) - Paper/resource collection for scene text detection & recognition (archived upstream; still a useful bibliography).
 - Contributions with license notes welcome via PR.
 
